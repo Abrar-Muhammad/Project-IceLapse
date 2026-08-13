@@ -1,4 +1,4 @@
-# Project-Glacier-Data-Logger
+# Project IceLapse
 # Glacier Thermal Gradient & Boundary Layer Logger
 
 An open-source, low-cost, multi-node temperature data logging system designed to capture high-resolution ground-to-air micro-climate thermal gradients on high-altitude glaciers in the Karakoram range (e.g., Biafo Glacier). 
