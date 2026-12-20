@@ -1,0 +1,83 @@
+{
+  "project": "Project IceLapse",
+  "doc_id": "PIL-SPEC-2026-V2",
+  "authors": [
+    "Muhammad Abrar",
+    "Mujtaba Ali"
+  ],
+  "affiliation_note": "Public School and College, Skardu (workspace/mentorship context; no school ownership transfer)",
+  "ownership": {
+    "type": "independent_student_initiative",
+    "open_access": true,
+    "commercial_monetization": false,
+    "school_ownership_transfer": false
+  },
+  "run_id": "basho-poc-01",
+  "status": "proof_of_concept_non_representative",
+  "location": {
+    "region": "Basho Glacier area, Skardu district, Gilgit-Baltistan, Pakistan",
+    "plus_code": "8J7QC8FF+3Q",
+    "elevation_m": 4500,
+    "elevation_ft": 15000
+  },
+  "timing": {
+    "timezone": "PKT (UTC+5)",
+    "start_local": "2026-09-30T15:17:25+05:00",
+    "end_local": "2026-10-02T11:36:12+05:00",
+    "window_duration_hours": 44.31,
+    "logging_interval_sec": 600,
+    "logging_interval_label": "10 minutes",
+    "intermediate_data_present": false,
+    "gap_note": "No intermediate telemetry files recorded between deployment and retrieval."
+  },
+  "weather": {
+    "at_deployment": "cloudy, no wind",
+    "at_retrieval": "partially cloudy, no wind",
+    "wind": "calm / no wind",
+    "intermediate_estimates": {
+      "2026-10-01": "estimated sunny (unverified; no intermediate log)",
+      "2026-10-02": "partially cloudy (matches retrieval observation)"
+    }
+  },
+  "hardware": {
+    "mcu": "ESP32 DevKit V1",
+    "bus": "1-Wire (4.7 kOhm pull-up resistor, Cat6 backbone cable)",
+    "sensors": "DS18B20 (10x waterproof stainless-steel probes, 6mm x 50mm)",
+    "sensor_count": 10,
+    "node_spacing_cm": 10,
+    "accuracy_c": 0.5,
+    "resolution_c": 0.0625,
+    "power": {
+      "battery": "12V Lead-Acid",
+      "charge_controller": "LD3024C PWM",
+      "buck_converter": "LM2596 HW-411 (to 5V)",
+      "recovery_note": "cold-boot solar recovery"
+    },
+    "enclosure": "ABS box with EPS insulation and reflective aluminum foil UV shield",
+    "retrieval": "local Wi-Fi AP"
+  },
+  "spatial_allocation_cm": [
+    { "sensor": 1, "position_cm": 20, "zone": "atmospheric_zone" },
+    { "sensor": 2, "position_cm": 10, "zone": "atmospheric_zone" },
+    { "sensor": 3, "position_cm": 0, "zone": "glacial_interface" },
+    { "sensor": 4, "position_cm": -10, "zone": "sub_surface_ice" },
+    { "sensor": 5, "position_cm": -20, "zone": "sub_surface_ice" },
+    { "sensor": 6, "position_cm": -30, "zone": "sub_surface_ice" },
+    { "sensor": 7, "position_cm": -40, "zone": "sub_surface_ice" },
+    { "sensor": 8, "position_cm": -50, "zone": "sub_surface_ice" },
+    { "sensor": 9, "position_cm": -60, "zone": "sub_surface_ice" },
+    { "sensor": 10, "position_cm": -70, "zone": "sub_surface_ice" }
+  ],
+  "dataset": {
+    "file": "TBD.csv",
+    "logged_points": 1510,
+    "success_rate_pct": 98.6
+  },
+  "data_caveats": {
+    "borehole_iced": false,
+    "thermal_regime": "iced-water / bench-style verification",
+    "valid_for_climate_normals": false,
+    "valid_for_pipeline_and_bus_check": true
+  },
+  "notes": "Proof-of-concept run prior to v3 Biafo Glacier deployment (planned June 2027). Reconcile logged_points (1510) and window_duration_hours (~44.3h) against the CSV timestamps once uploaded."
+}
