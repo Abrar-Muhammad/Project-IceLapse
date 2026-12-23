@@ -74,5 +74,5 @@ The logging node features an **ESP32 microcontroller** responsible for driving a
 ├── LICENSE         <-- MIT Open-Source License
 ├── README.md       <-- Project homepage
 ├── contributors.md <-- Project contributors and advisors
-└── methodology.md  <-- Field sampling strategy and calibration notes
+└── methodology.md  <-- Field sampling strategy
 ```
