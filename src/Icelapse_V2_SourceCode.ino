@@ -37,7 +37,7 @@ struct SensorNode {
   float depthCm;
   DeviceAddress address;
 };
-
+//Note: You need to first check the hardware serial numbers for each sensors
 SensorNode sensorList[10] = {
   {"Sensor 1",  "+20 cm (Air)",        20.0,  { 0x28, 0x0D, 0x8E, 0x79, 0x00, 0x00, 0x00, 0x06 }},
   {"Sensor 2",  "+10 cm (Air)",        10.0,  { 0x28, 0x85, 0x12, 0xB2, 0x00, 0x00, 0x00, 0x76 }},
