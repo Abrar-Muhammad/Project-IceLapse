@@ -1,6 +1,6 @@
 # Project IceLapse — Interactive 3D Visualization
 
-**Live Demo:** [View Project IceLapse Interactive 3D Model](https://abrar-muhammad.github.io/Project-IceLapse/)
+**Live Demo:** [View Project IceLapse Interactive 3D Model](https://abrar-muhammad.github.io/Project-IceLapse/results/basho_poc_3d.html)
 
 ## About This Visualization
 This page hosts the interactive 3D scientific visualization for **Project IceLapse** (`results/basho_poc_3d.html`), built to explore the project's proof-of-concept glacial thermal data directly in the browser without needing to download or run the plotting script locally.
