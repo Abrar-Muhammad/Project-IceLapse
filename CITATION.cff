@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this repository or proof-of-concept dataset, please cite it."
+title: "Project IceLapse V2 (Basho Valley PoC)"
+type: software
+version: "2.0-poc"
+date-released: "2026-12-29"
+repository-code: "https://github.com/Abrar-Muhammad/Project-IceLapse/tree/main"
+license: MIT
+authors:
+  - family-names: "Abrar"
+    given-names: "Muhammad"
+    orcid: "https://orcid.org/0009-0009-7928-9196"
+  - family-names: "Ali"
+    given-names: "Mujtaba"
